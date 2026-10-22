@@ -135,6 +135,6 @@ Currently exploring modern frontend development using React.
 
 ✓ Props
 
-✓ useState Hook
+✓ useState Hooks
 
-✓ useEffect Hook
+✓ useEffect Hooks
