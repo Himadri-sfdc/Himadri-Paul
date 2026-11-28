@@ -86,6 +86,7 @@ Experience building reusable and interactive Salesforce UI components.
 - Sorting
 - NavigationMixin
 - Reusable Components
+  
 
 
 ---
@@ -99,6 +100,7 @@ Experience building reusable and interactive Salesforce UI components.
 - Record Security Concepts
 - Data Import / Export
 - Salesforce Automation
+- ----------------------
 
 
 ---
@@ -116,6 +118,7 @@ Understanding of Salesforce integration concepts:
 - JSON Handling
 - API Callouts Basics
 - Integration Patterns
+- --------------------
 
 
 ---
